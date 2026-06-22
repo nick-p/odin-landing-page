@@ -1,0 +1,1 @@
+Repo for the Landing Page project for The Odin Project
