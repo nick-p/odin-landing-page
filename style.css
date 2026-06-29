@@ -144,3 +144,31 @@ button {
     font-weight: bold;
     font-style: normal;
 }
+
+#section-four-content {
+    background-color: #3882f6;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 30px 100px;
+    margin: 50px;
+    border-radius: 10px;
+}
+
+#section-four-content button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    border-radius: 5px;
+    border-color: #e5e7eb;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#section-four-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1
+}
+
