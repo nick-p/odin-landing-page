@@ -86,3 +86,42 @@ button {
     color: #e5e7eb;
     border-radius: 5px;
 }
+
+#section-two-header {
+    display: flex;
+    align-items: center;
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: center;
+}
+
+#section-two-content {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    margin: 20px;
+    align-items: center;
+}
+
+.section-two-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.section-two-item img {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #3882f6;
+    border-radius: 10px;
+}
+
+.section-two-item p {
+    font-size: 18px;
+    color: #1f2937;
+    text-align: center;
+}
