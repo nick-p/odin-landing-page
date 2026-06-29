@@ -125,3 +125,22 @@ button {
     color: #1f2937;
     text-align: center;
 }
+
+#section-three {
+    background-color: #e5e7eb;
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 200px;
+}
+
+#section-three cite {
+    align-self: flex-end;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: normal;
+}
